@@ -1,0 +1,57 @@
+
+div{
+    display: inline-block;
+    height: 100px;
+    width: 100px;
+    border: 2px solid;
+    background-color: gray;
+    border-radius: 10px;
+    
+}
+.container-relative{
+    margin-top: 20px;
+}
+
+#relative{
+    position: relative;
+    top: 100px;
+}
+
+.container-absolute{
+    margin-top: 120px;
+    height: 250px;
+    width: 650px;
+    border: 2px solid;
+    padding: 40px;
+    
+}
+.box1ab{
+    height: 100px;
+    width: 200px;
+    top: right;
+    background-color:green;
+}
+.box2ab{
+    height: 100px;
+    width: 200px;
+   
+    background-color: blue;
+}
+.box3ab{
+    height: 100px;
+    width: 200px;
+    background-color: red;
+    
+}
+.box4grande{
+    height: 100px;
+    width: 620px;
+}
+
+.container-fixed{
+    height: 300px;
+    width: 300px;
+    margin-top: 40px;
+    background-color: orange;
+    position: fixed;
+}
